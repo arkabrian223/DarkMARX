@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Arka Brian Dewara! 👋
 
-<!--
-**DarkMARX/DarkMARX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 Computer Engineering Student @ Universitas Indonesia
+## 🤖 AI & Machine Learning Researcher
 
-Here are some ideas to get you started:
+I am a Computer Engineering student at Universitas Indonesia with a deep interest in **Artificial Intelligence** and **Machine Learning**. My current research focuses on **Multimodal Emotion Recognition**, specifically exploring fusion techniques for visual and audio data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🏫 Studying **Computer Engineering** at Universitas Indonesia (Class of 2022).
+- 🔬 Co-authored research on **Multimodal Emotion Recognition** (QiR 2025).
+- 🐍 Completed Intermediate Python training at **Indonesia.AI**.
+- 🧠 Passionate about **Computer Vision**, **Deep Learning**, and **Human-Computer Interaction**.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+- **AI/ML:** Machine Learning, Deep Learning, Multimodal Learning, Computer Vision.
+- **Languages:** Python, C, C++.
+- **Tools & Frameworks:** PyTorch, TensorFlow, OpenCV, Git.
+- **Interests:** Data Structures, Algorithm Optimization, Embedded Systems.
+
+---
+
+### 📚 Notable Work & Research
+- **Research:** *"Comparative Study of Late Fusion Approaches for Multimodal Emotion Recognition from Facial Expression and Speech Prosody"* (QiR 2025).
+- **Project TipHew:** A Python-based pet boarding management system integrated with Google Sheets.
+
+---
+
+### 📫 Connect with me
+- **LinkedIn:** [linkedin.com/in/arkabrian](https://www.linkedin.com/in/arkabrian/)
+- **GitHub:** (You're already here!)
+
+---
+
+*"Exploring the intersection of hardware, software, and intelligence."*
